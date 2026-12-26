@@ -1,0 +1,46 @@
+<!doctype html><html lang="id"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Ruang Catatan</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 30% 0,#153936,transparent 60%),#091417;color:#ecfaf6;font:16px/1.55 system-ui;min-height:100vh}
+main{width:min(92%,670px);margin:auto;padding:9vh 0}header,li,footer{display:flex;align-items:center;justify-content:space-between;gap:16px}
+small{letter-spacing:3px;color:#a5d7c9;font-weight:600}h1{font-size:clamp(32px,6vw,48px);letter-spacing:-2px;margin:8px 0 22px}
+form,li{background:#102527;border:1px solid #2c4949;border-radius:18px;padding:19px}
+textarea{width:100%;background:none;color:inherit;border:none;resize:vertical;font:inherit;min-height:94px}button{cursor:pointer;background:ACCENT;color:INK;font:600 15px system-ui;border:none;border-radius:12px;padding:12px 18px}
+li button{background:transparent;color:#ffb7ae;padding:8px}
+ul{padding:0}li{margin:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}output,p{color:#bbcdca;font-size:14px}p{text-align:center;padding:22px}
+</style><main><small>RUANG PRIBADI</small><header><h1>Catatan</h1><span id="count"></span></header>
+<form><textarea maxlength="4000" aria-label="Catatan baru" placeholder="Tulis ide atau pengingat…"></textarea>
+<footer><output aria-live="polite">Tersimpan di perangkat ini</output><button>Simpan</button></footer></form>
+<ul></ul><p>Belum ada catatan.</p></main>
+<script>
+'use strict';
+const add=(items,text)=>ADD, removeAt=(items,index)=>REMOVE;
+const q=s=>document.querySelector(s), box=q('textarea'), info=q('output'), storageKey='kiln.notes.v1';
+let notes=[];
+function render(){
+ q('ul').replaceChildren();q('#count').textContent=notes.length+' catatan';q('p').hidden=notes.length>0;
+ notes.forEach((text,index)=>{
+ const row=document.createElement('li'), del=document.createElement('button');
+ del.textContent='Hapus';del.onclick=()=>save(removeAt(notes,index),'Catatan dihapus');
+ row.append(document.createTextNode(text),del);q('ul').append(row);
+ });
+}
+function read(){
+ try{const data=JSON.parse(localStorage.getItem(storageKey)||'[]');
+ if(!Array.isArray(data)||!data.every(t=>typeof t==='string'))throw Error();
+ notes=data;render()}catch{info.textContent='Data tidak dapat dibaca';q('form button').disabled=true}
+}
+function save(next,message){
+ try{localStorage.setItem(storageKey,JSON.stringify(next))}
+ catch{info.textContent='Gagal menyimpan. Periksa izin penyimpanan.';return false}
+ notes=next;render();info.textContent=message;return true;
+}
+q('form').onsubmit=e=>{e.preventDefault();const text=box.value.trim();
+ if(!text){info.textContent='Isi catatan terlebih dahulu';return}
+ const next=add(notes,text);if(next.length===notes.length){info.textContent='Catatan sudah ada';return}
+ if(save(next,'Catatan tersimpan'))box.value='';box.focus();
+};
+read();
+</script></html>

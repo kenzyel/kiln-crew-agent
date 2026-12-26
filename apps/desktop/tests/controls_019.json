@@ -1,0 +1,747 @@
+[
+ {
+  "page": 0,
+  "j": 21,
+  "label": "Semua"
+ },
+ {
+  "page": 0,
+  "j": 22,
+  "label": "Pin"
+ },
+ {
+  "page": 0,
+  "j": 23,
+  "label": "Arsip"
+ },
+ {
+  "page": 0,
+  "j": 24,
+  "label": "Studio QA"
+ },
+ {
+  "page": 0,
+  "j": 31,
+  "label": "＋"
+ },
+ {
+  "page": 0,
+  "j": 32,
+  "label": "@"
+ },
+ {
+  "page": 0,
+  "j": 34,
+  "label": "■"
+ },
+ {
+  "page": 0,
+  "j": 35,
+  "label": "Kirim"
+ },
+ {
+  "page": 0,
+  "j": 36,
+  "label": "Alur kerja →"
+ },
+ {
+  "page": 0,
+  "j": 37,
+  "label": "Pusat lampiran"
+ },
+ {
+  "page": 1,
+  "j": 23,
+  "label": "＋ Buat agen"
+ },
+ {
+  "page": 2,
+  "j": 24,
+  "label": "Buka ruang kode →"
+ },
+ {
+  "page": 2,
+  "j": 25,
+  "label": "Buka"
+ },
+ {
+  "page": 3,
+  "j": 23,
+  "label": "Proyek"
+ },
+ {
+  "page": 3,
+  "j": 24,
+  "label": "test.txt"
+ },
+ {
+  "page": 3,
+  "j": 32,
+  "label": "Usulkan patch"
+ },
+ {
+  "page": 3,
+  "j": 34,
+  "label": "Alur kerja →"
+ },
+ {
+  "page": 3,
+  "j": 35,
+  "label": "Tinjau patch"
+ },
+ {
+  "page": 3,
+  "j": 36,
+  "label": "Git"
+ },
+ {
+  "page": 4,
+  "j": 25,
+  "label": "Segarkan"
+ },
+ {
+  "page": 4,
+  "j": 26,
+  "label": "Tinjau"
+ },
+ {
+  "page": 4,
+  "j": 27,
+  "label": "completed"
+ },
+ {
+  "page": 5,
+  "j": 26,
+  "label": "Deteksi lokal"
+ },
+ {
+  "page": 5,
+  "j": 31,
+  "label": "Impor"
+ },
+ {
+  "page": 5,
+  "j": 32,
+  "label": "Atur"
+ },
+ {
+  "page": 5,
+  "j": 33,
+  "label": "Hubungkan"
+ },
+ {
+  "page": 5,
+  "j": 34,
+  "label": "Model saya"
+ },
+ {
+  "page": 7,
+  "j": 25,
+  "label": "Log audit"
+ },
+ {
+  "page": 8,
+  "j": 24,
+  "label": "＋ Tambah server MCP"
+ },
+ {
+  "page": 8,
+  "j": 25,
+  "label": "○ Nonaktif"
+ },
+ {
+  "page": 8,
+  "j": 26,
+  "label": "Kelola"
+ },
+ {
+  "page": 9,
+  "j": 27,
+  "label": "Simpan"
+ },
+ {
+  "page": 10,
+  "j": 26,
+  "label": "Periksa"
+ },
+ {
+  "page": 10,
+  "j": 27,
+  "label": "Detail"
+ },
+ {
+  "page": 10,
+  "j": 28,
+  "label": "○ Nonaktif"
+ },
+ {
+  "page": 11,
+  "j": 26,
+  "label": "Lokal"
+ },
+ {
+  "page": 11,
+  "j": 27,
+  "label": "Hybrid"
+ },
+ {
+  "page": 11,
+  "j": 28,
+  "label": "Cloud"
+ },
+ {
+  "page": 11,
+  "j": 30,
+  "label": "Uji koneksi"
+ },
+ {
+  "page": 11,
+  "j": 33,
+  "label": "Buka grup"
+ },
+ {
+  "page": 12,
+  "j": 24,
+  "label": "Simpan grup"
+ },
+ {
+  "page": 13,
+  "j": 24,
+  "label": "Lepas pin"
+ },
+ {
+  "page": 13,
+  "j": 25,
+  "label": "Arsipkan"
+ },
+ {
+  "page": 13,
+  "j": 26,
+  "label": "Hapus"
+ },
+ {
+  "page": 13,
+  "j": 27,
+  "label": "qwen2.5:0.5b"
+ },
+ {
+  "page": 13,
+  "j": 31,
+  "label": "● Aktif"
+ },
+ {
+  "page": 14,
+  "j": 24,
+  "label": "Simpan grup"
+ },
+ {
+  "page": 15,
+  "j": 23,
+  "label": "Duplikat"
+ },
+ {
+  "page": 15,
+  "j": 24,
+  "label": "Simpan agen"
+ },
+ {
+  "page": 16,
+  "j": 24,
+  "label": "Tambahkan ke grup"
+ },
+ {
+  "page": 16,
+  "j": 25,
+  "label": "● Aktif"
+ },
+ {
+  "page": 16,
+  "j": 26,
+  "label": "● Aktif"
+ },
+ {
+  "page": 16,
+  "j": 28,
+  "label": "Duplikat"
+ },
+ {
+  "page": 17,
+  "j": 23,
+  "label": "Buka proyek"
+ },
+ {
+  "page": 18,
+  "j": 23,
+  "label": "Proyek"
+ },
+ {
+  "page": 18,
+  "j": 24,
+  "label": "test.txt"
+ },
+ {
+  "page": 18,
+  "j": 31,
+  "label": "Log audit"
+ },
+ {
+  "page": 18,
+  "j": 32,
+  "label": "Alur kerja →"
+ },
+ {
+  "page": 18,
+  "j": 33,
+  "label": "Tinjau patch"
+ },
+ {
+  "page": 18,
+  "j": 34,
+  "label": "Git"
+ },
+ {
+  "page": 19,
+  "j": 23,
+  "label": "Proyek"
+ },
+ {
+  "page": 19,
+  "j": 24,
+  "label": "test.txt"
+ },
+ {
+  "page": 19,
+  "j": 31,
+  "label": "Tinjau perintah"
+ },
+ {
+  "page": 19,
+  "j": 32,
+  "label": "Alur kerja →"
+ },
+ {
+  "page": 19,
+  "j": 33,
+  "label": "Tinjau patch"
+ },
+ {
+  "page": 19,
+  "j": 34,
+  "label": "Git"
+ },
+ {
+  "page": 20,
+  "j": 23,
+  "label": "Proyek"
+ },
+ {
+  "page": 20,
+  "j": 24,
+  "label": "test.txt"
+ },
+ {
+  "page": 20,
+  "j": 31,
+  "label": "Buka tugas"
+ },
+ {
+  "page": 20,
+  "j": 32,
+  "label": "Alur kerja →"
+ },
+ {
+  "page": 20,
+  "j": 33,
+  "label": "Tinjau patch"
+ },
+ {
+  "page": 20,
+  "j": 34,
+  "label": "Git"
+ },
+ {
+  "page": 21,
+  "j": 25,
+  "label": "Lihat"
+ },
+ {
+  "page": 21,
+  "j": 26,
+  "label": "Segarkan"
+ },
+ {
+  "page": 22,
+  "j": 25,
+  "label": "Konfirmasi unduhan"
+ },
+ {
+  "page": 22,
+  "j": 26,
+  "label": "Uji kemampuan"
+ },
+ {
+  "page": 22,
+  "j": 27,
+  "label": "Simpan"
+ },
+ {
+  "page": 23,
+  "j": 24,
+  "label": "Pilih profil"
+ },
+ {
+  "page": 23,
+  "j": 25,
+  "label": "Uji"
+ },
+ {
+  "page": 24,
+  "j": 25,
+  "label": "Ekspor log"
+ },
+ {
+  "page": 25,
+  "j": 27,
+  "label": "Coba lagi"
+ },
+ {
+  "page": 25,
+  "j": 28,
+  "label": "Mode lokal"
+ },
+ {
+  "page": 25,
+  "j": 29,
+  "label": "Jalankan alat"
+ },
+ {
+  "page": 26,
+  "j": 24,
+  "label": "Semua"
+ },
+ {
+  "page": 26,
+  "j": 25,
+  "label": "Pin"
+ },
+ {
+  "page": 26,
+  "j": 26,
+  "label": "Arsip"
+ },
+ {
+  "page": 26,
+  "j": 27,
+  "label": "Studio QA"
+ },
+ {
+  "page": 26,
+  "j": 29,
+  "label": "Buka chat"
+ },
+ {
+  "page": 26,
+  "j": 30,
+  "label": "Patch"
+ },
+ {
+  "page": 27,
+  "j": 24,
+  "label": "Ruang kode"
+ },
+ {
+  "page": 27,
+  "j": 25,
+  "label": "Diff"
+ },
+ {
+  "page": 27,
+  "j": 26,
+  "label": "Tinjau"
+ },
+ {
+  "page": 27,
+  "j": 27,
+  "label": "● Aktif"
+ },
+ {
+  "page": 28,
+  "j": 24,
+  "label": "Pratinjau"
+ },
+ {
+  "page": 29,
+  "j": 27,
+  "label": "Terminal"
+ },
+ {
+  "page": 29,
+  "j": 28,
+  "label": "Log audit"
+ },
+ {
+  "page": 30,
+  "j": 24,
+  "label": "Diff"
+ },
+ {
+  "page": 30,
+  "j": 25,
+  "label": "○ Nonaktif"
+ },
+ {
+  "page": 30,
+  "j": 26,
+  "label": "Simpan"
+ },
+ {
+  "page": 31,
+  "j": 24,
+  "label": "Jalankan uji"
+ },
+ {
+  "page": 33,
+  "j": 25,
+  "label": "Uji koneksi"
+ },
+ {
+  "page": 33,
+  "j": 26,
+  "label": "● Aktif"
+ },
+ {
+  "page": 33,
+  "j": 27,
+  "label": "Simpan"
+ },
+ {
+  "page": 34,
+  "j": 24,
+  "label": "Deteksi ulang"
+ },
+ {
+  "page": 34,
+  "j": 25,
+  "label": "Simpan"
+ },
+ {
+  "page": 34,
+  "j": 26,
+  "label": "Model saya"
+ },
+ {
+  "page": 35,
+  "j": 26,
+  "label": "○ Nonaktif"
+ },
+ {
+  "page": 35,
+  "j": 27,
+  "label": "● Aktif"
+ },
+ {
+  "page": 35,
+  "j": 28,
+  "label": "Simpan"
+ },
+ {
+  "page": 35,
+  "j": 29,
+  "label": "Cadangkan"
+ },
+ {
+  "page": 35,
+  "j": 30,
+  "label": "Ekspor"
+ },
+ {
+  "page": 35,
+  "j": 31,
+  "label": "Pulihkan"
+ },
+ {
+  "page": 36,
+  "j": 25,
+  "label": "Simpan"
+ },
+ {
+  "page": 36,
+  "j": 28,
+  "label": "● Aktif"
+ },
+ {
+  "page": 37,
+  "j": 25,
+  "label": "Uji koneksi"
+ },
+ {
+  "page": 37,
+  "j": 28,
+  "label": "Simpan"
+ },
+ {
+  "page": 38,
+  "j": 24,
+  "label": "Lihat tugas"
+ },
+ {
+  "page": 38,
+  "j": 25,
+  "label": "Simpan & tinjau izin"
+ },
+ {
+  "page": 39,
+  "j": 28,
+  "label": "Cari"
+ },
+ {
+  "page": 40,
+  "j": 27,
+  "label": "Lihat"
+ },
+ {
+  "page": 42,
+  "j": 25,
+  "label": "Lihat model"
+ },
+ {
+  "page": 42,
+  "j": 26,
+  "label": "Segarkan"
+ },
+ {
+  "page": 43,
+  "j": 25,
+  "label": "Load"
+ },
+ {
+  "page": 43,
+  "j": 28,
+  "label": "Unload"
+ },
+ {
+  "page": 43,
+  "j": 31,
+  "label": "Unload"
+ },
+ {
+  "page": 44,
+  "j": 25,
+  "label": "Kirim uji"
+ },
+ {
+  "page": 44,
+  "j": 26,
+  "label": "Uji"
+ },
+ {
+  "page": 45,
+  "j": 25,
+  "label": "Terapkan"
+ },
+ {
+  "page": 46,
+  "j": 26,
+  "label": "Uji koneksi"
+ },
+ {
+  "page": 46,
+  "j": 29,
+  "label": "Simpan"
+ },
+ {
+  "page": 47,
+  "j": 27,
+  "label": "Detail"
+ },
+ {
+  "page": 47,
+  "j": 28,
+  "label": "Chat"
+ },
+ {
+  "page": 47,
+  "j": 29,
+  "label": "Tinjau"
+ },
+ {
+  "page": 48,
+  "j": 24,
+  "label": "Tandai semua dibaca"
+ },
+ {
+  "page": 48,
+  "j": 25,
+  "label": "Buka"
+ },
+ {
+  "page": 48,
+  "j": 26,
+  "label": "✓"
+ },
+ {
+  "page": 55,
+  "j": 24,
+  "label": "Tetap lokal"
+ },
+ {
+  "page": 55,
+  "j": 25,
+  "label": "Hubungkan"
+ },
+ {
+  "page": 56,
+  "j": 26,
+  "label": "Kartu model"
+ },
+ {
+  "page": 58,
+  "j": 24,
+  "label": "Laporan"
+ },
+ {
+  "page": 59,
+  "j": 23,
+  "label": "Diff"
+ },
+ {
+  "page": 59,
+  "j": 24,
+  "label": "Tinjau commit"
+ },
+ {
+  "page": 59,
+  "j": 25,
+  "label": "Tinjau push"
+ },
+ {
+  "page": 60,
+  "j": 26,
+  "label": "Pilih"
+ },
+ {
+  "page": 61,
+  "j": 24,
+  "label": "Detail"
+ },
+ {
+  "page": 61,
+  "j": 25,
+  "label": "Segarkan"
+ },
+ {
+  "page": 62,
+  "j": 24,
+  "label": "Hubungkan"
+ },
+ {
+  "page": 62,
+  "j": 25,
+  "label": "Kelola"
+ },
+ {
+  "page": 62,
+  "j": 26,
+  "label": "Katalog"
+ }
+]

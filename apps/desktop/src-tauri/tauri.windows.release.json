@@ -1,0 +1,8 @@
+{
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "windows": { "nsis": { "compression": "zlib" } },
+    "resources": { "target/kiln-runtime/": "kiln-runtime/" }
+  }
+}
